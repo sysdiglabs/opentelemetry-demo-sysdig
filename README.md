@@ -59,25 +59,6 @@ We welcome any vendor to fork the project to demonstrate their services and
 adding a link below. The community is committed to maintaining the project and
 keeping it up to date for you.
 
-|                           |                |                                  |
-|---------------------------|----------------|----------------------------------|
-| [AlibabaCloud LogService] | [Google Cloud] | [Rootprint]                      |
-| [Amazon Web Services]     | [Grafana Labs] | [Sentry]                         |
-| [Apache Doris]            | [Guance]       | [ServiceNow Cloud Observability] |
-| [AppDynamics]             | [Honeycomb.io] | [SigNoz]                         |
-| [Aspecto]                 | [Instana]      | [SolarWinds Observability]       |
-| [Axiom]                   | [Kloudfuse]    | [Splunk]                         |
-| [Axoflow]                 | [Kopai]        | [Sumo Logic]                     |
-| [Azure Data Explorer]     | [Last9]        | [Tayga]                          |
-| [Bronto]                  | [Liatrio]      | [TelemetryHub]                   |
-| [Causely]                 | [Logz.io]      | [Teletrace]                      |
-| [ClickStack]              | [New Relic]    | [Tinybird]                       |
-| [Coralogix]               | [Oodle]        | [Trace0]                         |
-| [Dash0]                   | [OpenObserve]  | [Tracetest]                      |
-| [Datadog]                 | [OpenSearch]   | [Tsuga]                          |
-| [Dynatrace]               | [Oracle]       | [Uptrace]                        |
-| [Elastic]                 | [Parseable]    | [VictoriaMetrics]                |
-
 ## Contributing
 
 To get involved with the project see our [CONTRIBUTING](CONTRIBUTING.md)
